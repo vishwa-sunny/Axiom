@@ -21,3 +21,7 @@ pubspec_overrides.yaml
 # Serverpod App Studio: this machine's preview address and screenshots
 .appstudio/preview.json
 .appstudio/screenshots/
+
+findmypool_server/docker-compose.yaml
+
+findmypool_server/docker-compose.yaml
