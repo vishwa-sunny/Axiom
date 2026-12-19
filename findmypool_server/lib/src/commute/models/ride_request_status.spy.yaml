@@ -1,0 +1,7 @@
+enum: RideRequestStatus
+serialized: byName
+values:
+  - pending
+  - confirmed
+  - declined
+  - completed

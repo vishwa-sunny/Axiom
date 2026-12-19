@@ -1,0 +1,7 @@
+class: AreaDemandSummary
+fields:
+  campusId: int
+  pickupArea: String
+  travelDay: String
+  requestCount: int
+  summaryText: String

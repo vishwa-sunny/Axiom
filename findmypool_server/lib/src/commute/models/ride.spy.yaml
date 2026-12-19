@@ -1,0 +1,20 @@
+class: Ride
+table: ride
+fields:
+  rideKey: String, unique
+  driverProfileId: int, relation(parent=demo_profile, onDelete=Cascade)
+  campusId: int, relation(parent=campus, onDelete=Cascade)
+  driverName: String
+  campusName: String
+  rideType: RideType
+  totalSeats: int
+  recurringDays: List<String>
+  notes: String?
+  isDemo: bool, default=true
+  isActive: bool, default=true
+  createdAt: DateTime, default=now
+indexes:
+  ride_campus_active_idx:
+    fields: campusId, isActive
+  ride_driver_idx:
+    fields: driverProfileId

@@ -1,0 +1,6 @@
+class: RideWithStops
+fields:
+  ride: Ride
+  stops: List<RideStop>
+  availableSeatsByDay: Map<String, int>
+  confirmedCountByDay: Map<String, int>

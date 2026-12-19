@@ -1,0 +1,12 @@
+class: NearbyStopPair
+table: nearby_stop_pair
+fields:
+  campusId: int, relation(parent=campus, onDelete=Cascade)
+  stopName: String
+  nearbyStopName: String
+  note: String
+  isDemo: bool, default=true
+indexes:
+  nearby_stop_pair_unique_idx:
+    fields: campusId, stopName, nearbyStopName
+    unique: true

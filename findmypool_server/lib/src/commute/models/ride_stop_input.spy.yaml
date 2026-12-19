@@ -1,0 +1,4 @@
+class: RideStopInput
+fields:
+  stopName: String
+  pickupMinutes: int

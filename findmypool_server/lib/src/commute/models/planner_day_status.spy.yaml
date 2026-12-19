@@ -1,0 +1,9 @@
+enum: PlannerDayStatus
+serialized: byName
+values:
+  - unselected
+  - confirmed
+  - pending
+  - available
+  - alternative
+  - noMatch

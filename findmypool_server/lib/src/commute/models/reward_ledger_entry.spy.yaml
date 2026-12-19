@@ -1,0 +1,15 @@
+class: RewardLedgerEntry
+table: reward_ledger_entry
+fields:
+  profileId: int, relation(parent=demo_profile, onDelete=Cascade)
+  rideRequestId: int, relation(parent=ride_request, onDelete=Cascade)
+  points: int
+  tripDate: String
+  reason: String
+  awardedAt: DateTime, default=now
+indexes:
+  reward_ledger_unique_award_idx:
+    fields: profileId, rideRequestId
+    unique: true
+  reward_ledger_profile_idx:
+    fields: profileId

@@ -1,0 +1,9 @@
+class: OfferRideInput
+fields:
+  driverProfileId: int
+  campusId: int
+  rideType: RideType
+  stops: List<RideStopInput>
+  totalSeats: int
+  recurringDays: List<String>
+  notes: String?

@@ -1,0 +1,5 @@
+enum: MatchKind
+serialized: byName
+values:
+  - exact
+  - alternative

@@ -1,0 +1,32 @@
+class: RideRequest
+table: ride_request
+fields:
+  requestKey: String, unique
+  rideId: int, relation(parent=ride, onDelete=Cascade)
+  riderProfileId: int, relation(parent=demo_profile, onDelete=Cascade)
+  driverProfileId: int, relation(parent=demo_profile, onDelete=Cascade)
+  riderName: String
+  driverName: String
+  campusId: int, relation(parent=campus, onDelete=Cascade)
+  pickupStop: String
+  dropStop: String
+  pickupMinutes: int
+  travelDay: String
+  tripDate: String
+  rideType: RideType
+  status: RideRequestStatus
+  isAlternative: bool, default=false
+  alternativeNote: String?
+  driverMarkedComplete: bool, default=false
+  riderMarkedComplete: bool, default=false
+  completedAt: DateTime?
+  pointsAwarded: bool, default=false
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+indexes:
+  ride_request_ride_day_status_idx:
+    fields: rideId, travelDay, status
+  ride_request_rider_status_idx:
+    fields: riderProfileId, status
+  ride_request_driver_status_idx:
+    fields: driverProfileId, status

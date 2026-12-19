@@ -1,0 +1,20 @@
+class: SavedUnmatchedRequest
+table: saved_unmatched_request
+fields:
+  requestKey: String, unique
+  riderProfileId: int, relation(parent=demo_profile, onDelete=Cascade)
+  riderName: String
+  campusId: int, relation(parent=campus, onDelete=Cascade)
+  campusName: String
+  pickupArea: String
+  dropStop: String
+  preferredStartMinutes: int
+  preferredEndMinutes: int
+  rideType: RideType
+  travelDays: List<String>
+  createdAt: DateTime, default=now
+indexes:
+  saved_unmatched_campus_idx:
+    fields: campusId
+  saved_unmatched_rider_idx:
+    fields: riderProfileId

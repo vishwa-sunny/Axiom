@@ -1,0 +1,12 @@
+class: CampusStop
+table: campus_stop
+fields:
+  campusId: int, relation(parent=campus, onDelete=Cascade)
+  stopName: String
+  areaGroup: String
+  sortOrder: int
+  isDemo: bool, default=true
+indexes:
+  campus_stop_unique_idx:
+    fields: campusId, stopName
+    unique: true

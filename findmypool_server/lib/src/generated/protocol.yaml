@@ -1,0 +1,38 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+commute:
+  - ensureDemoSeeded:
+  - getCampuses:
+  - getCampusStops:
+  - getNearbyStopPairs:
+  - getDemoProfiles:
+  - offerRide:
+  - getRidesForDriver:
+  - getRidesForCampus:
+  - findRides:
+  - makeMyMatch:
+  - createRideRequest:
+  - getRiderRequests:
+  - getDriverIncomingRequests:
+  - respondToRideRequest:
+  - markRideCompleted:
+  - getWeeklyPlanner:
+  - saveUnmatchedRequest:
+  - getSavedRequestsForRider:
+  - getAreaDemandSummary:
+  - getStreakAndRewards:
+greeting:
+  - hello:

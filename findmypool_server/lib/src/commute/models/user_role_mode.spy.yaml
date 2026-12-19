@@ -1,0 +1,6 @@
+enum: UserRoleMode
+serialized: byName
+values:
+  - driver
+  - rider
+  - both

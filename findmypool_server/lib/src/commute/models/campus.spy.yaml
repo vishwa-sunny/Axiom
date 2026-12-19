@@ -1,0 +1,7 @@
+class: Campus
+table: campus
+fields:
+  code: String, unique
+  name: String
+  city: String
+  isDemo: bool, default=true

@@ -1,0 +1,13 @@
+class: RideStop
+table: ride_stop
+fields:
+  rideId: int, relation(parent=ride, onDelete=Cascade)
+  stopName: String
+  stopOrder: int
+  pickupMinutes: int
+indexes:
+  ride_stop_order_unique_idx:
+    fields: rideId, stopOrder
+    unique: true
+  ride_stop_name_idx:
+    fields: rideId, stopName

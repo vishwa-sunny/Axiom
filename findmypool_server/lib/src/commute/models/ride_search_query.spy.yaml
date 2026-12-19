@@ -1,0 +1,11 @@
+class: RideSearchQuery
+fields:
+  campusId: int
+  filterByCampus: bool, default=true
+  pickupStop: String
+  dropStop: String
+  preferredStartMinutes: int
+  preferredEndMinutes: int
+  rideType: RideType
+  travelDays: List<String>
+  alternativeWindowMinutes: int, default=15

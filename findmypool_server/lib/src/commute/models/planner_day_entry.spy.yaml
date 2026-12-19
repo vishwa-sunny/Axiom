@@ -1,0 +1,13 @@
+class: PlannerDayEntry
+fields:
+  day: String
+  status: PlannerDayStatus
+  statusLabel: String
+  summary: String
+  matchingRideCount: int
+  pendingCount: int
+  confirmedCount: int
+  activeRequestId: int?
+  pickupStop: String?
+  dropStop: String?
+  pickupMinutes: int?

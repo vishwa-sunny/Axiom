@@ -1,0 +1,6 @@
+class: RideSearchResponse
+fields:
+  exactMatches: List<MatchResult>
+  hasExactMatches: bool
+  alternativeCount: int
+  message: String

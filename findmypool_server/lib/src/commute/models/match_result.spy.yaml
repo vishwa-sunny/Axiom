@@ -1,0 +1,15 @@
+class: MatchResult
+fields:
+  kind: MatchKind
+  ride: RideWithStops
+  pickupStop: String
+  dropStop: String
+  pickupMinutes: int
+  matchingDays: List<String>
+  unmatchedDays: List<String>
+  availableSeatsByDay: Map<String, int>
+  explanations: List<String>
+  adjustmentNotes: List<String>
+  usesNearbyStop: bool, default=false
+  requestedOriginalPickup: String
+  minutesDelta: int, default=0

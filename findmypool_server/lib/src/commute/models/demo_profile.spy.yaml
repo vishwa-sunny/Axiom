@@ -1,0 +1,14 @@
+class: DemoProfile
+table: demo_profile
+fields:
+  demoKey: String, unique
+  displayName: String
+  roleMode: UserRoleMode
+  campusId: int, relation(parent=campus, onDelete=Cascade)
+  campusName: String
+  departmentLabel: String
+  vehiclePreference: RideType?
+  avatarInitials: String
+  accentHex: String
+  bioNote: String
+  isDemo: bool, default=true

@@ -1,0 +1,5 @@
+class: MakeMyMatchResponse
+fields:
+  alternatives: List<MatchResult>
+  hasAlternatives: bool
+  message: String

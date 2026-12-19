@@ -1,0 +1,5 @@
+enum: RideType
+serialized: byName
+values:
+  - car
+  - bike

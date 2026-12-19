@@ -1,0 +1,15 @@
+class: StreakRewardSummary
+fields:
+  profileId: int
+  currentStreak: int
+  longestStreak: int
+  completedRideCount: int
+  mostRecentCompletedDate: String?
+  totalPoints: int
+  nextBadgeTitle: String?
+  nextBadgeCurrent: int
+  nextBadgeTarget: int
+  badges: List<RewardBadgeStatus>
+  recentLedger: List<RewardLedgerEntry>
+  timezoneLabel: String
+  disclaimer: String
